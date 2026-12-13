@@ -55,5 +55,8 @@
     "webrtc",
     "ion",
     "js"
-  ]
+  ],
+  "resolutions": {
+    "minimist": "^1.2.8"
+  }
 }
