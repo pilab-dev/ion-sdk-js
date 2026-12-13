@@ -6,6 +6,7 @@
       "esnext"
     ],
     "strict": true,
+    "skipLibCheck": true,
     "module": "commonjs",
     "outDir": "./lib",
     "declaration": true
