@@ -47,7 +47,7 @@
     "events": "^3.0.0",
     "google-protobuf": "^3.6.1",
     "sdp-transform": "^2.14.0",
-    "uuid": "^8.0.0"
+    "uuid": "^14.0.3"
   },
   "keywords": [
     "pion",
